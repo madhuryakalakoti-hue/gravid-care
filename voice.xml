@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say language="hi-IN" voice="woman">
+    नमस्ते। यह GravidCare voice support है। पेट दर्द, बुखार, सूजन के लिए सलाह उपलब्ध है।
+  </Say>
+  <Pause length="1"/>
+  <Say language="en-IN" voice="woman">
+    For emergency symptoms, please contact ASHA worker or dial one zero eight immediately.
+  </Say>
+</Response>

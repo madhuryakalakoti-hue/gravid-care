@@ -1,0 +1,17 @@
+{
+  "name": "GravidCare",
+  "short_name": "GravidCare",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#4a67f5",
+  "theme_color": "#5c6cff",
+  "description": "Rural voice bot + urban pregnancy tracker",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/mdi/heart-pulse.svg?color=%23ffffff",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
